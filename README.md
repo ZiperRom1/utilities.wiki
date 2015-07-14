@@ -1,6 +1,7 @@
 ##This repository contains the followings features
 
-****IniFileManager class which can:
+IniFileManager class which can:
+
 * parse ini conf file
 * get parameter from ini file
 * set parameter to ini file
@@ -23,6 +24,8 @@ ORM console mode based on the DataBase class to perform basic database manipulat
 ***
 
 Benchmark class (uncomplete) to test class method performance.
+
+***
 
 All those classes respect PHP PSR-2 standard and are 100% php documented.
 The code uses advanced strucure like Traits to avoid code replication.
